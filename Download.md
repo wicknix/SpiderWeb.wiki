@@ -11,3 +11,17 @@ Welcome to the SpiderWeb wiki!
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
 
 [![spiderweb.png](https://i.postimg.cc/8PqXvsrV/spiderweb.png)](https://postimg.cc/9rYB5mpx)
+
+**Bonus****
+- SpiderMail 1.0.0 for PowerPC 32-bit Linux
+- Also built on top of the Unified XUL Platform [UXP](https://github.com/moonchildproductions/uxp)
+- Rebranded from [Interlink](http://binaryoutcast.com/projects/interlink/)
+- SpiderMail is a Mail, RSS, and Newsgroups client
+- Just extract the binary archive and run the binary (spidermail)
+- Download binary archive [here](https://drive.google.com/file/d/1yBDltU5gWWunfTNs2bHxOCAXI973k7Up/view?usp=sharing)
+- Download source archive [here](https://drive.google.com/file/d/1aenporBrWgdaXVViax3BNaa0Mh9nWm5D/view?usp=sharing)
+
+[![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
+
+Note: Neither of these in their original state would ever have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
+
