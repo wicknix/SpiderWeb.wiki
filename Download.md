@@ -18,7 +18,7 @@ Welcome to the SpiderWeb wiki!
 - Forked and Rebranded from [Interlink](http://binaryoutcast.com/projects/interlink/)
 - SpiderMail is a Mail, RSS, and Newsgroups client
 - Just extract the binary archive and run the binary (spidermail)
-- Download binary archive [here](https://drive.google.com/file/d/1yBDltU5gWWunfTNs2bHxOCAXI973k7Up/view?usp=sharing)
+- Download binary archive [here](https://drive.google.com/drive/folders/1z4C_dp6zPaz8z0TRXV5AfWrdwE5m891X)
 - Download source archive [here](https://drive.google.com/file/d/1aenporBrWgdaXVViax3BNaa0Mh9nWm5D/view?usp=sharing)
 
 [![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
