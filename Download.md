@@ -5,7 +5,7 @@ Welcome to the SpiderWeb wiki!
 - Forked and rebranded from [Borealis](http://binaryoutcast.com/projects/borealis/)
 - Compatible with *some* [add-ons](https://drive.google.com/drive/folders/1qUY4UL678WxTna81mBcqOxYpi1wUNUoV)
 - Classic customizable interface
-- Download binary archive [here](https://drive.google.com/drive/folders/1z4C_dp6zPaz8z0TRXV5AfWrdwE5m891X)
+- Download binary archive [here](https://drive.google.com/file/d/1-svTru9PmR2L3U9qlcimlE6FEbFD6aSn/view?usp=sharing)
 - Download source archive [here](https://drive.google.com/file/d/1XpADLtJQ8nRBDykXefZ4gYj9vh7oYXev/view?usp=sharing)
 - Just extract the binary archive and run the binary (spiderweb)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
@@ -18,7 +18,7 @@ Welcome to the SpiderWeb wiki!
 - Forked and Rebranded from [Interlink](http://binaryoutcast.com/projects/interlink/)
 - SpiderMail is a Mail, RSS, and Newsgroups client
 - Just extract the binary archive and run the binary (spidermail)
-- Download binary archive [here](https://drive.google.com/drive/folders/1z4C_dp6zPaz8z0TRXV5AfWrdwE5m891X)
+- Download binary archive [here](https://drive.google.com/file/d/10BNak6Ss-uF8i6zS1hatX4FA5MPsxpdR/view?usp=sharing)
 - Download source archive [here](https://drive.google.com/file/d/1aenporBrWgdaXVViax3BNaa0Mh9nWm5D/view?usp=sharing)
 
 [![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
