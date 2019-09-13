@@ -1,12 +1,10 @@
 Welcome to the SpiderWeb wiki!
 
 - SpiderWeb 2.1.0 for PowerPC 32-bit Linux (built on ubuntu 16.04.6)
-- Built on top of the Unified XUL Platform [UXP](https://github.com/moonchildproductions/uxp)
-- Forked and rebranded from [Borealis](http://binaryoutcast.com/projects/borealis/)
+- Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Compatible with *some* [add-ons](https://drive.google.com/drive/folders/1qUY4UL678WxTna81mBcqOxYpi1wUNUoV)
 - Classic customizable interface
 - Download binary archive [here](https://drive.google.com/open?id=1cyUDIhMdxq8Ae3NUFYzu3umjki5gt0SC)
-- Download source archive [here](https://drive.google.com/file/d/1XpADLtJQ8nRBDykXefZ4gYj9vh7oYXev/view?usp=sharing)
 - Just extract the binary archive and run the binary (spiderweb)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
 
@@ -14,7 +12,7 @@ Welcome to the SpiderWeb wiki!
 
 ****Bonus****
 - SpiderMail 2.0.0 for PowerPC 32-bit Linux
-- Also built on top of the Unified XUL Platform [UXP](https://github.com/moonchildproductions/uxp)
+- Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Forked and Rebranded from [Interlink](http://binaryoutcast.com/projects/interlink/)
 - SpiderMail is a Mail, RSS, and Newsgroups client
 - Just extract the binary archive and run the binary (spidermail)
