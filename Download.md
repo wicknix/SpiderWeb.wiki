@@ -17,9 +17,10 @@ Welcome to the SpiderWeb wiki!
 - SpiderMail is a Mail, RSS, and Newsgroups client
 - Just extract the binary archive and run the binary (spidermail)
 - Download binary archive [here](https://drive.google.com/file/d/10BNak6Ss-uF8i6zS1hatX4FA5MPsxpdR/view?usp=sharing)
-- Download source archive [here](https://drive.google.com/file/d/1aenporBrWgdaXVViax3BNaa0Mh9nWm5D/view?usp=sharing)
 
 [![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
 
 Note: Neither of these in their original state would have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
+
+- Download source archive [here](https://drive.google.com/open?id=1fLTjxJ31XujcRf7YQ8Qol1eAj5tSXkD5)
 
