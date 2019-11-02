@@ -1,6 +1,6 @@
 Welcome to the SpiderWeb wiki!
 
-- SpiderWeb 2.1.0 for PowerPC 32-bit Linux (built on ubuntu 16.04.6)
+- SpiderWeb 2.1.0 for PowerPC 32-bit Linux
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Compatible with *some* [add-ons](https://drive.google.com/drive/folders/1qUY4UL678WxTna81mBcqOxYpi1wUNUoV)
 - Classic customizable interface
