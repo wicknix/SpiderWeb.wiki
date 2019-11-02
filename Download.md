@@ -4,7 +4,8 @@ Welcome to the SpiderWeb wiki!
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Compatible with *some* [add-ons](https://drive.google.com/drive/folders/1qUY4UL678WxTna81mBcqOxYpi1wUNUoV)
 - Classic customizable interface
-- Download binary archive [here](https://drive.google.com/open?id=1cyUDIhMdxq8Ae3NUFYzu3umjki5gt0SC)
+- Download binary for Ubuntu 16 / Debian 10 [here](https://drive.google.com/open?id=1cyUDIhMdxq8Ae3NUFYzu3umjki5gt0SC)
+- Download binary for Ubuntu 12/14 / Debian 8 [here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&p=49212&fbclid=IwAR1v-P9r6wvpE4XeaW6UrDFCfNkYrLMWfHO4V72Cwkg9yjWUhLANhqdwbrU#p49212)
 - Just extract the binary archive and run the binary (spiderweb)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
 
