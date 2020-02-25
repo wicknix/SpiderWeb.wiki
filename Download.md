@@ -5,7 +5,7 @@ Welcome to the SpiderWeb wiki!
 - Compatible with *some* [add-ons](https://drive.google.com/drive/folders/1qUY4UL678WxTna81mBcqOxYpi1wUNUoV)
 - Classic customizable interface
 - Download v2.2.1 binary for Ubuntu 16 / Debian 10 / Void-PPC (32-bit) [here](https://drive.google.com/file/d/10cGE-40bsh1tZzhzZgmRFM0s17EAoT3h/view?usp=sharing)
-- Download v2.1.0 binary for Ubuntu 12/14 / Debian 8 (32-bit) [here](http://forum.hyperion-entertainment.com/viewtopic.php?f=58&p=49212&fbclid=IwAR1v-P9r6wvpE4XeaW6UrDFCfNkYrLMWfHO4V72Cwkg9yjWUhLANhqdwbrU#p49212)
+- Download v2.1.0 binary for Ubuntu 12/14 / Debian 8 (32-bit) [here](https://drive.google.com/file/d/1lPXhC40UDNKqnI4cq-apEV4DXyTNyMj4/view?usp=sharing)
 - Download v2.1.0 binary for Fedora / openSUSE (64-bit) [here](http://www.xenosoft.de/spiderweb-2.1.0.linux-powerpc64.tar.bz2) (contributed by xeno74)
 - Just extract the binary archive and run the binary (spiderweb)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
