@@ -13,7 +13,7 @@ Welcome to the SpiderWeb wiki!
 [![spiderweb.png](https://i.postimg.cc/8PqXvsrV/spiderweb.png)](https://postimg.cc/9rYB5mpx)
 
 ****Bonus****
-- SpiderMail 2.0.0 for PowerPC 32-bit Linux
+- SpiderMail 2.0.0 for PowerPC 32-bit Linux (Ubuntu16, Debian 10, Void-PPC glibc)
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Forked and Rebranded from [Interlink](http://binaryoutcast.com/projects/interlink/)
 - SpiderMail is a Mail, RSS, and Newsgroups client
