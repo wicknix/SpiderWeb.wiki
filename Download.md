@@ -28,6 +28,6 @@ Note: Neither of these in their original state would have ever been considered f
 
 ****Bonus Again****
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
-- Download for Ubuntu12/14/16, Debian8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
+- Download for Ubuntu12/14/16, Debian8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/132oDmwDr9JAVAfi5vHLpKGJugrvqLuB7/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
