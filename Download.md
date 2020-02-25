@@ -4,7 +4,7 @@ Welcome to the SpiderWeb wiki!
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Compatible with *some* [add-ons](https://drive.google.com/drive/folders/1qUY4UL678WxTna81mBcqOxYpi1wUNUoV)
 - Classic customizable interface
-- Download v2.2.1 binary for Ubuntu 16 / Debian 10 / Void-PPC (32-bit) [here](https://drive.google.com/file/d/10cGE-40bsh1tZzhzZgmRFM0s17EAoT3h/view?usp=sharing)
+- Download v2.2.1 binary for Ubuntu 16 / Debian 10 / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/10cGE-40bsh1tZzhzZgmRFM0s17EAoT3h/view?usp=sharing)
 - Download v2.2.1 binary for Ubuntu 12/14 / Debian 8 (32-bit) [here](https://drive.google.com/file/d/1lPXhC40UDNKqnI4cq-apEV4DXyTNyMj4/view?usp=sharing)
 - Download v2.1.0 binary for Fedora / openSUSE (64-bit) [here](http://www.xenosoft.de/spiderweb-2.1.0.linux-powerpc64.tar.bz2) (contributed by xeno74)
 - Just extract the binary archive and run the binary (spiderweb)
@@ -25,4 +25,9 @@ Welcome to the SpiderWeb wiki!
 Note: Neither of these in their original state would have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
 
 - Download source archive for both [here](https://drive.google.com/open?id=1fLTjxJ31XujcRf7YQ8Qol1eAj5tSXkD5)
+
+****Bonus Again****
+- InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
+- Download for Ubuntu12/14/16, Debian8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
+![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
