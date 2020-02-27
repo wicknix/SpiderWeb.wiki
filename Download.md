@@ -7,18 +7,16 @@ Welcome to the SpiderWeb wiki!
 - Download v2.2.1 binary for Ubuntu 16 / Debian 10 / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/10cGE-40bsh1tZzhzZgmRFM0s17EAoT3h/view?usp=sharing)
 - Download v2.2.1 binary for Ubuntu 12/14 / Debian 8 (32-bit) [here](https://drive.google.com/file/d/1lPXhC40UDNKqnI4cq-apEV4DXyTNyMj4/view?usp=sharing)
 - Download v2.1.0 binary for Fedora / openSUSE (64-bit) [here](http://www.xenosoft.de/spiderweb-2.1.0.linux-powerpc64.tar.bz2) (contributed by xeno74)
-- Just extract the binary archive and run the binary (spiderweb)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
 
 [![spiderweb.png](https://i.postimg.cc/8PqXvsrV/spiderweb.png)](https://postimg.cc/9rYB5mpx)
 
 ****Bonus****
-- SpiderMail 2.0.0 for PowerPC 32-bit Linux (Ubuntu16, Debian 10, Void-PPC glibc)
+- SpiderMail 2.2.1 for PowerPC 32-bit Linux (Ubuntu12/14/16, Debian8/9/10/Sid, Void-PPC glibc)
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Forked and Rebranded from [Interlink](http://binaryoutcast.com/projects/interlink/)
 - SpiderMail is a Mail, RSS, and Newsgroups client
-- Just extract the binary archive and run the binary (spidermail)
-- Download binary archive [here](https://drive.google.com/file/d/10BNak6Ss-uF8i6zS1hatX4FA5MPsxpdR/view?usp=sharing)
+- Download [here](https://drive.google.com/file/d/1tZqs8-mFkajLw_6QkLF7uhrdsc8u_9xj/view?usp=sharing)
 
 [![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
 
@@ -28,6 +26,6 @@ Note: Neither of these in their original state would have ever been considered f
 
 ****Bonus Again****
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
-- Download for Ubuntu12/14/16, Debian8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/132oDmwDr9JAVAfi5vHLpKGJugrvqLuB7/view?usp=sharing)
+- Download for Ubuntu12/14/16, Debian8/9/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/132oDmwDr9JAVAfi5vHLpKGJugrvqLuB7/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
