@@ -4,15 +4,14 @@ Welcome to the SpiderWeb wiki!
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Compatible with *some* useful [add-ons](https://drive.google.com/file/d/1AvVF2hMkmWYvIDPeIjk40gTchn9NSorI/view?usp=sharing)
 - Classic customizable interface
-- Download v2.2.1 binary for Ubuntu 16 / Debian 10 / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/10cGE-40bsh1tZzhzZgmRFM0s17EAoT3h/view?usp=sharing)
-- Download v2.2.1 binary for Ubuntu 12/14 / Debian 8 (32-bit) [here](https://drive.google.com/file/d/1lPXhC40UDNKqnI4cq-apEV4DXyTNyMj4/view?usp=sharing)
+- Download v2.2.2 binary for Ubuntu 12/14/16 / Debian 8/10/sid / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1DpSIoj2L4x4QVO_I-4XOyO1ha7_PPEVP/view?usp=sharing)
 - Download v2.2.1 binary for Fedora / openSUSE / Debian (64-bit) [here](http://www.xenosoft.de/spiderweb-2.2.1.linux-powerpc64.tar.bz2) (contributed by xeno74)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
 
 [![spiderweb.png](https://i.postimg.cc/8PqXvsrV/spiderweb.png)](https://postimg.cc/9rYB5mpx)
 
 ****Bonus****
-- SpiderMail 2.2.1 for PowerPC 32-bit Linux (Ubuntu12/14/16, Debian8/9/10/Sid, Void-PPC glibc)
+- SpiderMail 2.2.1 for PowerPC 32-bit Linux (Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC glibc) (32-bit)
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Forked and Rebranded from [Interlink](http://binaryoutcast.com/projects/interlink/)
 - SpiderMail is a Mail, RSS, and Newsgroups client
@@ -26,7 +25,7 @@ Note: Neither of these in their original state would have ever been considered f
 
 ****Bonus Again****
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
-- Download for Ubuntu12/14/16, Debian8/9/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/132oDmwDr9JAVAfi5vHLpKGJugrvqLuB7/view?usp=sharing)
+- Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/132oDmwDr9JAVAfi5vHLpKGJugrvqLuB7/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 Download quick and dirty source [here](https://drive.google.com/file/d/11FO7aLNmOzN4uPS55kBIQDyIJgq1NKnJ/view?usp=sharing)
 
