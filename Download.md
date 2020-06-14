@@ -5,7 +5,7 @@ Welcome to the SpiderWeb wiki!
 - Compatible with *some* useful [add-ons and themes](https://drive.google.com/file/d/1AvVF2hMkmWYvIDPeIjk40gTchn9NSorI/view?usp=sharing)
 - Classic customizable interface
 - Download v2.2.2 binary for Ubuntu 12/14/16 / Debian 8/10/sid / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1DpSIoj2L4x4QVO_I-4XOyO1ha7_PPEVP/view?usp=sharing)
-- Download v2.2.1 binary for Fedora / openSUSE / Debian (64-bit) [here](http://www.xenosoft.de/spiderweb-2.2.1.linux-powerpc64.tar.bz2) (contributed by xeno74)
+- Download v2.2.2 binary for Fedora / openSUSE / Debian (64-bit) [here](http://www.xenosoft.de/spiderweb-2.2.2.linux-powerpc64.tar.bz2) (contributed by xeno74)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
 
 [![spiderweb.png](https://i.postimg.cc/8PqXvsrV/spiderweb.png)](https://postimg.cc/9rYB5mpx)
