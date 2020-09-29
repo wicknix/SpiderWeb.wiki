@@ -30,3 +30,9 @@ Note: Neither of these in their original state would have ever been considered f
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 Download quick and dirty source [here](https://drive.google.com/file/d/11FO7aLNmOzN4uPS55kBIQDyIJgq1NKnJ/view?usp=sharing)
 
+****Bonus Bonus Again Again****
+- Faded Orb browser is a rebranded Pale Moon (Notice the spin on the naming?)
+- Download for Ubuntu 16, Debian 10/Sid, and Void-PPC (glibc version) (32-bit) [Here](https://drive.google.com/file/d/1ZtWhfeHmvnurq7jdBllKo3A9-UDCi_Qe/view?usp=sharing)
+![Faded Orb](https://postimg.cc/HVsYyDHS)
+Download quick and dirty source [Here](https://drive.google.com/file/d/1QqhsnLvC-JfOFRIHPOoTLQPnH-IXOesi/view?usp=sharing)
+
