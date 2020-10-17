@@ -22,17 +22,14 @@ Welcome to the SpiderWeb wiki!
 
 Note: Neither of these in their original state would have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
 
-- Download source archive for both [here](https://drive.google.com/open?id=1fLTjxJ31XujcRf7YQ8Qol1eAj5tSXkD5)
-
 ****Bonus Again****
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
 - Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1hOX2MMg62FN3JvVUCVVe9SzlH-v_UKEy/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
-Download quick and dirty source [here](https://drive.google.com/file/d/11FO7aLNmOzN4uPS55kBIQDyIJgq1NKnJ/view?usp=sharing)
 
 ****Bonus Bonus Again Again****
 - Faded Orb browser is a rebranded Pale Moon 28 (Notice the spin on the naming?)
 - Download for Ubuntu 16, Debian 10/Sid, and Void-PPC (glibc version) (32-bit) [Here](https://drive.google.com/file/d/1ZtWhfeHmvnurq7jdBllKo3A9-UDCi_Qe/view?usp=sharing)
 [![fadedorb.png](https://i.postimg.cc/9FyrsCkj/fadedorb.png)](https://postimg.cc/HVsYyDHS)
-Download quick and dirty source [Here](https://drive.google.com/file/d/1QqhsnLvC-JfOFRIHPOoTLQPnH-IXOesi/view?usp=sharing)
+- Download source archive for all of the above [Here](https://drive.google.com/file/d/1p2ubUbs9yFaso-aDCyh7D54Z3HWBreNL/view?usp=sharing)
 
