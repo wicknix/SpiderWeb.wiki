@@ -24,6 +24,7 @@ Note: Neither of these in their original state would have ever been considered f
 
 ****Bonus Again****
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
+- Download for Void-PPC 64-bit (G5/BE glibc) [here](https://drive.google.com/file/d/1qRtYYl2_X4SIPxOUuJsZ7aRq2XBwoU0K/view?usp=sharing)
 - Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1hOX2MMg62FN3JvVUCVVe9SzlH-v_UKEy/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
