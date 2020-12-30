@@ -4,8 +4,8 @@ Welcome to the SpiderWeb wiki!
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Compatible with *some* useful [add-ons and themes](https://drive.google.com/file/d/1AvVF2hMkmWYvIDPeIjk40gTchn9NSorI/view?usp=sharing)
 - Classic customizable interface
-- Download v2.2.2 binary for Ubuntu 12/14/16 / Debian 8/10/sid / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1DpSIoj2L4x4QVO_I-4XOyO1ha7_PPEVP/view?usp=sharing)
-- **Note**: You'll need to create a symlink for spiderweb/interweb/spidermail/faded orb to work in void32.
+- Download v2.2.3 binary for Ubuntu 12/14/16 / Debian 8/10/sid / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1bGkUjiZXefVY20nWpq6Mli0jz1QaELYk/view?usp=sharing)
+- **Note**: You'll need to create a symlink for spiderweb/interweb/spidermail/faded orb to work in void32 and Debian 10/Sid.
 sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 - Download v2.2.2 binary for Void-PPC (glibc/be) (64-bit) [here](https://drive.google.com/file/d/1gdo3zTOY1HRbW6sUg0mRFB-xJdP0mYv3/view?usp=sharing)
 - Download v2.2.2 binary for Fedora / openSUSE / Debian (64-bit) [here](http://www.xenosoft.de/spiderweb-2.2.2.linux-powerpc64.tar.bz2) (contributed by xeno74)
