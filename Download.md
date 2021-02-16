@@ -1,6 +1,6 @@
 Welcome to the SpiderWeb wiki!
 
-- SpiderWeb Browser for PowerPC Linux and [MacOS](https://randommacstuff.blogspot.com/p/spiderweb-browser.html)
+- SpiderWeb Browser for PowerPC Linux and [Legacy Mac OS X](https://randommacstuff.blogspot.com/p/spiderweb-browser.html)
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Compatible with *some* useful [add-ons and themes](https://drive.google.com/file/d/1AvVF2hMkmWYvIDPeIjk40gTchn9NSorI/view?usp=sharing)
 - Classic customizable interface
