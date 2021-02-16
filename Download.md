@@ -22,8 +22,6 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 
 [![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
 
-Note: Neither of these in their original state would have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
-
 ****Bonus Again****
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
 - Download for Void-PPC 64-bit (G5/BE glibc) [here](https://drive.google.com/file/d/1qRtYYl2_X4SIPxOUuJsZ7aRq2XBwoU0K/view?usp=sharing)
@@ -34,5 +32,7 @@ Note: Neither of these in their original state would have ever been considered f
 - Faded Orb browser is a rebranded Pale Moon 28 (Notice the spin on the naming?)
 - Download for Ubuntu 16, Debian 10/Sid, and Void-PPC (glibc version) (32-bit) [Here](https://drive.google.com/file/d/1ZtWhfeHmvnurq7jdBllKo3A9-UDCi_Qe/view?usp=sharing)
 [![fadedorb.png](https://i.postimg.cc/9FyrsCkj/fadedorb.png)](https://postimg.cc/HVsYyDHS)
+
+- Note: None of these in their original state would have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
 - Download source archive for all of the above [Here](https://drive.google.com/file/d/1p2ubUbs9yFaso-aDCyh7D54Z3HWBreNL/view?usp=sharing)
 
