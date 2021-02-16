@@ -17,8 +17,7 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 ****Bonus****
 - SpiderMail 2.2.1 for PowerPC 32-bit Linux (Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC glibc) (32-bit)
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
-- Forked and Rebranded from [Interlink](http://binaryoutcast.com/projects/interlink/)
-- SpiderMail is a Mail, RSS, and Newsgroups client
+- SpiderMail is a Mail, RSS, and Newsgroups client similar to Thunderbird
 - Download [here](https://drive.google.com/file/d/1tZqs8-mFkajLw_6QkLF7uhrdsc8u_9xj/view?usp=sharing)
 
 [![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
