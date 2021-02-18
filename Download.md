@@ -2,7 +2,7 @@ Welcome to the SpiderWeb wiki!
 
 - SpiderWeb Browser for PowerPC Linux and [Legacy Mac OS X](https://randommacstuff.blogspot.com/p/spiderweb-browser.html)
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
-- Compatible with *some* useful [add-ons and themes](https://drive.google.com/file/d/1AvVF2hMkmWYvIDPeIjk40gTchn9NSorI/view?usp=sharing)
+- Compatible with *some* useful [add-ons and themes](https://drive.google.com/file/d/1Nb-rRtxqAAvWcq8k1g5jg-rmxi0gcZZm/view?usp=sharing
 - Classic customizable interface
 - Download v2.2.3 binary for Ubuntu 12/14/16 / Debian 8/10/sid / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1bGkUjiZXefVY20nWpq6Mli0jz1QaELYk/view?usp=sharing)
 - **Note**: You'll need to create a symlink for spiderweb/interweb/spidermail/faded orb to work in void32 and Debian 10/Sid.
