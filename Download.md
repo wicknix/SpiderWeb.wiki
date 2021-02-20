@@ -10,7 +10,7 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 - Download v2.2.2 binary for Void-PPC (glibc/be) (64-bit) [here](https://drive.google.com/file/d/1gdo3zTOY1HRbW6sUg0mRFB-xJdP0mYv3/view?usp=sharing)
 - Download v2.2.2 binary for Fedora / openSUSE / Debian (64-bit) [here](http://www.xenosoft.de/spiderweb-2.2.2.linux-powerpc64.tar.bz2) (contributed by xeno74)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
-- **Important** Install this [polyfill](https://drive.google.com/file/d/18KJjJrO9NsPGNlVeBT8J5ccEREpfSJFq/view?usp=sharing) extension to get github working again for any or all of these browsers.
+- **Important** Install this [polyfill](https://drive.google.com/file/d/1dr8laMmz-Qjdn8pf5GM6E3pLqxYBOPvL/view?usp=sharing) extension to get github working again for any or all of these browsers.
 
 [![spiderweb.png](https://i.postimg.cc/8PqXvsrV/spiderweb.png)](https://postimg.cc/9rYB5mpx)
 
