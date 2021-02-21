@@ -36,3 +36,7 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 - Note: None of these in their original state would have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
 - Download source archive for all of the above [Here](https://drive.google.com/file/d/1p2ubUbs9yFaso-aDCyh7D54Z3HWBreNL/view?usp=sharing)
 
+**A little something extra**
+- SeaMonkey 2.49 for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc) (32-bit)
+- Download [here](https://drive.google.com/file/d/151Xlvd5DCnTLKqcTz_RyV2REYIDDzdlV/view?usp=sharing)
+[![Seamonkey.png](https://i.postimg.cc/28tnyYqw/Seamonkey.png)](https://postimg.cc/ppDmcgJh)
