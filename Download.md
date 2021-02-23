@@ -4,6 +4,7 @@ Welcome to the SpiderWeb wiki!
 - Built on top of the Unified XUL Platform modified for powerpc [UXP4PPC32](https://github.com/wicknix/UXP4PPC32)
 - Compatible with *some* useful [add-ons and themes](https://drive.google.com/file/d/1Nb-rRtxqAAvWcq8k1g5jg-rmxi0gcZZm/view?usp=sharing)
 - Classic customizable interface
+- 2.2.3 update released on 12/30/2020
 - Download v2.2.3 binary for Ubuntu 12/14/16 / Debian 8/10/sid / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1bGkUjiZXefVY20nWpq6Mli0jz1QaELYk/view?usp=sharing)
 - **Note**: You'll need to create a symlink for spiderweb/interweb/spidermail/faded orb to work in void32 and Debian 10/Sid.
 sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
@@ -23,20 +24,21 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 [![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
 
 ****Bonus Again****
+- Updated 06/07/2020
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
 - Download for Void-PPC 64-bit (G5/BE glibc) [here](https://drive.google.com/file/d/1qRtYYl2_X4SIPxOUuJsZ7aRq2XBwoU0K/view?usp=sharing)
 - Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1hOX2MMg62FN3JvVUCVVe9SzlH-v_UKEy/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
-****Bonus Bonus Again Again****
-- Faded Orb browser is a rebranded Pale Moon 28 (Notice the spin on the naming?)
-- Download for Ubuntu 16, Debian 10/Sid, and Void-PPC (glibc version) (32-bit) [Here](https://drive.google.com/file/d/1ZtWhfeHmvnurq7jdBllKo3A9-UDCi_Qe/view?usp=sharing)
+****Bonus Bonus Again Again**** Updated 02/22/2021
+- Faded Orb browser is a rebranded Pale Moon 28. Notice the spin on the naming? Get it? ;-)
+- Download for Ubuntu 12/14/16, Debian 8/10/Sid, and Void-PPC (glibc version) (32-bit) [Here](https://drive.google.com/file/d/1EaENs6lF4tQQavJc-3UAUV-H8WH-a69m/view?usp=sharing)
 [![fadedorb.png](https://i.postimg.cc/9FyrsCkj/fadedorb.png)](https://postimg.cc/HVsYyDHS)
 
 - Note: None of these in their original state would have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
 - Download source archive for all of the above [Here](https://drive.google.com/file/d/1p2ubUbs9yFaso-aDCyh7D54Z3HWBreNL/view?usp=sharing)
 
-**A little something extra**
+**A little something extra** Added on 02/21/2021
 - SeaMonkey Suite for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc) (32-bit)
 - Download [here](https://drive.google.com/file/d/151Xlvd5DCnTLKqcTz_RyV2REYIDDzdlV/view?usp=sharing)
 [![Seamonkey.png](https://i.postimg.cc/28tnyYqw/Seamonkey.png)](https://postimg.cc/ppDmcgJh)
