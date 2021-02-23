@@ -30,7 +30,8 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 - Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1hOX2MMg62FN3JvVUCVVe9SzlH-v_UKEy/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
-****Bonus Bonus Again Again**** Updated 02/22/2021
+****Bonus Bonus Again Again**** 
+- Updated 02/22/2021
 - Faded Orb browser is a rebranded Pale Moon 28. Notice the spin on the naming? Get it? ;-)
 - Download for Ubuntu 12/14/16, Debian 8/10/Sid, and Void-PPC (glibc version) (32-bit) [Here](https://drive.google.com/file/d/1EaENs6lF4tQQavJc-3UAUV-H8WH-a69m/view?usp=sharing)
 [![fadedorb.png](https://i.postimg.cc/9FyrsCkj/fadedorb.png)](https://postimg.cc/HVsYyDHS)
@@ -38,7 +39,8 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 - Note: None of these in their original state would have ever been considered for official release/support by their developers due to the platform. That is my reason for forking/rebranding. PowerPC Linux deserves these. :)
 - Download source archive for all of the above [Here](https://drive.google.com/file/d/1p2ubUbs9yFaso-aDCyh7D54Z3HWBreNL/view?usp=sharing)
 
-**A little something extra** Added on 02/21/2021
+**A little something extra** 
+- Added on 02/21/2021
 - SeaMonkey Suite for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc) (32-bit)
 - Download [here](https://drive.google.com/file/d/151Xlvd5DCnTLKqcTz_RyV2REYIDDzdlV/view?usp=sharing)
 [![Seamonkey.png](https://i.postimg.cc/28tnyYqw/Seamonkey.png)](https://postimg.cc/ppDmcgJh)
