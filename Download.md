@@ -32,7 +32,7 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 
 ****Bonus Bonus Again Again**** 
 - Updated 02/22/2021
-- Faded Orb browser is a rebranded Pale Moon 28. Notice the spin on the naming? Get it? ;-)
+- Faded Orb browser is a rebranded Pale Moon 28/29. Notice the spin on the naming? Get it? ;-)
 - Download for Ubuntu 12/14/16, Debian 8/10/Sid, and Void-PPC (glibc version) (32-bit) [Here](https://drive.google.com/file/d/1EaENs6lF4tQQavJc-3UAUV-H8WH-a69m/view?usp=sharing)
 [![fadedorb.png](https://i.postimg.cc/9FyrsCkj/fadedorb.png)](https://postimg.cc/HVsYyDHS)
 
