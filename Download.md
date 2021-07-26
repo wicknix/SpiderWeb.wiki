@@ -24,10 +24,10 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 [![spidermail.png](https://i.postimg.cc/TPgQRnht/spidermail.png)](https://postimg.cc/yJ60jgmR)
 
 ****Bonus Again****
-- Updated 06/07/2020
+- Updated 07/26/2021 (ppc32)
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
 - Download for Void-PPC 64-bit (G5/BE glibc) [here](https://drive.google.com/file/d/1qRtYYl2_X4SIPxOUuJsZ7aRq2XBwoU0K/view?usp=sharing)
-- Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1hOX2MMg62FN3JvVUCVVe9SzlH-v_UKEy/view?usp=sharing)
+- Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1WkeF_UuHfAfRPaJocEMunIZvnbrTVNkr/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
 ****Bonus Bonus Again Again**** 
