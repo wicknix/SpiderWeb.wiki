@@ -8,7 +8,6 @@ Welcome to the SpiderWeb wiki!
 - Download v2.2.3 binary for Ubuntu 12/14/16 / Debian 8/10/sid / Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1bGkUjiZXefVY20nWpq6Mli0jz1QaELYk/view?usp=sharing)
 - **Note**: You'll need to create a symlink for spiderweb/interweb/spidermail/faded orb to work in void32 and Debian 10/Sid.
 sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
-- Download v2.2.2 binary for Void-PPC (glibc/be) (64-bit) [here](https://drive.google.com/file/d/1gdo3zTOY1HRbW6sUg0mRFB-xJdP0mYv3/view?usp=sharing)
 - Download v2.2.2 binary for Fedora / openSUSE / Debian (64-bit) [here](http://www.xenosoft.de/spiderweb-2.2.2.linux-powerpc64.tar.bz2) (contributed by xeno74)
 - SpiderWeb's icon was made by Freepik from https://www.flaticon.com/
 - **Important** Install this [polyfill](https://drive.google.com/file/d/1dr8laMmz-Qjdn8pf5GM6E3pLqxYBOPvL/view?usp=sharing) extension to get github working again for any or all of these browsers (except seamonkey).
@@ -26,7 +25,6 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 ****Bonus Again****
 - Updated 07/26/2021 (ppc32)
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
-- Download for Void-PPC 64-bit (G5/BE glibc) [here](https://drive.google.com/file/d/1qRtYYl2_X4SIPxOUuJsZ7aRq2XBwoU0K/view?usp=sharing)
 - Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1WkeF_UuHfAfRPaJocEMunIZvnbrTVNkr/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
