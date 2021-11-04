@@ -26,6 +26,8 @@ sudo ln -s /usr/lib/libffi.so.7 /usr/lib/libffi.so.6
 - Updated 07/26/2021 (ppc32)
 - InterWeb browser rebranded and based on [Basilisk](https://basilisk-browser.org)
 - Download for Ubuntu 12/14/16, Debian 8/10/Sid, Void-PPC (glibc version) (32-bit) [here](https://drive.google.com/file/d/1WkeF_UuHfAfRPaJocEMunIZvnbrTVNkr/view?usp=sharing)
+- Download for Void-PPC (glibc G5 64-bit) [here](https://drive.google.com/file/d/1qRtYYl2_X4SIPxOUuJsZ7aRq2XBwoU0K/view?usp=sharing)
+- **Required for InterWeb 64-bit to run. ICU67 libs. Manually extract as root.** Get it [here](https://drive.google.com/file/d/1UGo27d3zh_2KBuhDsJpRYIpvNYFXr5Ht/view?usp=sharing)
 ![InterWeb](https://forums.macrumors.com/attachments/interweb-ppc32-png.893419/)
 
 ****Bonus Bonus Again Again**** 
